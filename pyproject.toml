@@ -1,0 +1,19 @@
+[project]
+name = "eggsight"
+version = "0.1.0"
+description = "Agent that counts live and dead zebrafish eggs with YOLO11 and LangGraph, with operator review"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0,<2",
+    "langchain-openai>=1.0",
+    "langgraph>=1.0",
+    "python-dotenv>=1.0",
+    "streamlit>=1.50",
+    "ultralytics>=8.3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
